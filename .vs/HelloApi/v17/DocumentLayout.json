@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MSI\\source\\repos\\HelloApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\data\\fakeuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\data\\fakeuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\middlewares\\jwtgatemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\middlewares\\jwtgatemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\controllers\\hellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|c:\\users\\msi\\source\\repos\\helloapi\\helloapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4F9090BA-F795-4766-9C08-8513FBA29BBF}|HelloApi\\HelloApi.csproj|solutionrelative:helloapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JwtGateMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Middlewares\\JwtGateMiddleware.cs",
+              "RelativeDocumentMoniker": "HelloApi\\Middlewares\\JwtGateMiddleware.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Middlewares\\JwtGateMiddleware.cs",
+              "RelativeToolTip": "HelloApi\\Middlewares\\JwtGateMiddleware.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:53:21.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HelloController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Controllers\\HelloController.cs",
+              "RelativeDocumentMoniker": "HelloApi\\Controllers\\HelloController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Controllers\\HelloController.cs",
+              "RelativeToolTip": "HelloApi\\Controllers\\HelloController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:52:54.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "HelloApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "HelloApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:51:37.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FakeUserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Data\\FakeUserRepo.cs",
+              "RelativeDocumentMoniker": "HelloApi\\Data\\FakeUserRepo.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Data\\FakeUserRepo.cs",
+              "RelativeToolTip": "HelloApi\\Data\\FakeUserRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:50:33.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HelloApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Models\\User.cs",
+              "RelativeToolTip": "HelloApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:49:59.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "HelloApi\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "HelloApi\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:49:36.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "HelloApi\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Services\\TokenService.cs",
+              "RelativeToolTip": "HelloApi\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T00:49:10.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Program.cs",
+              "RelativeDocumentMoniker": "HelloApi\\Program.cs",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\Program.cs",
+              "RelativeToolTip": "HelloApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:25:25.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\appsettings.json",
+              "RelativeDocumentMoniker": "HelloApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\MSI\\source\\repos\\HelloApi\\HelloApi\\appsettings.json",
+              "RelativeToolTip": "HelloApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T00:39:17.327Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
